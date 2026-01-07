@@ -1,0 +1,72 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: bold;
+}
+
+ul {
+    padding-left: 0 ;
+    margin: 0;
+}
+
+li {
+    padding: 16px;
+    
+    border-bottom: 1px solid black;
+    
+}
+
+li:hover {
+    background-color: coral;
+}
+
+.navlinks {
+    background-color: lightcoral;
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.imagebanner {
+    background-image: url("images/video game icon.png");
+    padding: 50px 0;
+    background-size: cover;
+} 
+
+h2 {
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+
+.introduction {
+    text-align: center;
+    color: grey;
+    font-size: 1.5rem;
+}
+
+.ourgames {
+    text-align: center;
+    margin: 32px;
+}
+
+@media screen and (min-width: 700px) {
+    ul {
+        text-align: right;
+    }  
+    
+    li {
+        display: inline-block;
+        border-bottom: 0px;
+        border-left: 1px solid black;
+    }
+    .game {
+        width: 33%;
+        display: inline-block;
+        vertical-align: top;
+    }  
+    
+    
+}
